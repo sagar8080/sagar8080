@@ -1,21 +1,21 @@
-## Hi there! 👋
+# Sagar Das
 
-I'm Sagar, a data engineer by passion with a keen interest in utilizing best software practices to build data products. Welcome to my GitHub profile! 🚀
+Senior Data Engineer at Quantiphi. I work on healthcare search and AI agents, from getting data into BigQuery to checking which tools an agent can use.
 
-## About Me
-- 💻 I'm currently studying Information Management, specializing in Data Science at the University of Maryland and working as a `Data Specialist` at the `Division of Information Technology`.
-- 🔍 I'm actively seeking opportunities to contribute to open-source projects and collaborate on interesting projects.
+At the University of Maryland, I built a streaming pipeline that handled more than 20 million events a day. I also worked on a retrieval prototype for 100,000 survey responses.
 
-## My Interests
-- 📊 **Data Engineering:** I love working with large datasets, building scalable data pipelines, and designing efficient data architectures.
-- 👨‍💻 **Software Engineering:** I enjoy developing robust and maintainable software solutions, implementing best practices, and solving complex problems.
-- ⚙️ **MLOps:** I'm passionate about bridging the gap between machine learning and operations, automating ML workflows, and deploying ML models in production environments.
+[Portfolio](https://sagardas.info/) · [Engineering notes](https://sagardas.info/writing/) · [LinkedIn](https://www.linkedin.com/in/sagardas08/) · [Email](mailto:sagardas.work@gmail.com)
 
-## Get in Touch
-- 📫 Feel free to reach out to me via [Email](mailto:sagardas.work@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/sagardas08).
-- 💬 Let's chat about data engineering, software engineering, MLOps, or tech in general!
+## Apps
 
-## Let's Connect
-- 🔗 [LinkedIn](https://www.linkedin.com/in/sagardas08)
-- 🌐 [Website](https://sagar8080.github.io)
-- 📝 [Blog](https://medium.com/@sgx08)
+- [Kivi](https://sagardas.info/products/kivi/) — An agent for data and ML work. Review a proposed change, set limits and inspect the run. In development.
+- [Buntini](https://github.com/sagar8080/buntini) — A desktop cat that helps with reminders, timers and email drafts.
+- [Stashed](https://github.com/sagar8080/stashed) — A Mac app for tracing changes in spending back to individual purchases.
+
+## Engineering notes
+
+- [Why we used PySpark and BigQuery for NYC crash data](https://sagardas.info/writing/nyc-vehicle-crashes/)
+- [What exactly did you approve when an AI agent asked for permission?](https://sagardas.info/writing/approval-needs-a-data-model/)
+- [When a retrieval system should decline to answer](https://sagardas.info/writing/refusal-is-the-feature/)
+
+More writing on [Medium](https://medium.com/@sgx08).
